@@ -1,0 +1,8 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://x-token-auth:ATCTT3xFfGN0r5Yhx7-ha26FuK5YSipih-oCCfiuVGw-kMJkPumfU7nWu3Ps23vavYluMGYWxKh3bqPH6nbvtlgDhL2Nxk8VjfsTmytAN_A2o6ZvdDZ_wN-ZxpwvO6epQQYLJHxX0-sNYbZ3z8iB85wopMZqF4rubBwVRos2SmeTKcKy8yCiae8=432028D6@bitbucket.org/project-tools-santillana/placement_test_2025.git
